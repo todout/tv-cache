@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-26T21:22:52.253790+00:00",
+ "updated_at_ms": 1798320166506,
+ "tokens": 5,
+ "accounts": 3,
+ "named_accounts": 3,
+ "anonymous_sources": 0,
+ "sessions": 4,
+ "labels": [
+  {
+   "label": "6260D1",
+   "tokens": 3,
+   "sessions": 2,
+   "kind": "account"
+  },
+  {
+   "label": "A77FEC",
+   "tokens": 1,
+   "sessions": 1,
+   "kind": "account"
+  },
+  {
+   "label": "A8C25C",
+   "tokens": 1,
+   "sessions": 1,
+   "kind": "account"
+  }
+ ],
+ "playme": {
+  "checked_at": "2026-12-26T21:20:41.240581+00:00",
+  "checked_at_ms": 1798320035129,
+  "channels": [
+   {
+    "id": "tnt_sports_2",
+    "name": "TNT Sports (Opción 2)",
+    "mpd_status": 200,
+    "mpd_ok": true,
+    "license_status": 405,
+    "license_ok": true,
+    "max_height": 1080,
+    "max_bandwidth": 4500000,
+    "widevine": true
+   },
+   {
+    "id": "espn_premium_2",
+    "name": "ESPN Premium (Opción 2)",
+    "mpd_status": 200,
+    "mpd_ok": true,
+    "license_status": 405,
+    "license_ok": true,
+    "max_height": 720,
+    "max_bandwidth": 4500000,
+    "widevine": true
+   }
+  ]
+ }
+}
